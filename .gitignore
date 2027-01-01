@@ -15,3 +15,11 @@ nbproject/private/
 .classpath
 .project
 .vscode/
+
+# BlueJ and JVM generated files
+*.ctxt
+*-DESKTOP-*
+hs_err_pid*.log
+doc/
+progdoc/
+userdoc/
