@@ -40,7 +40,7 @@ You start with 5 moves of oxygen, so find the bottle first. Monsters cost 2 extr
 To watch a full winning run, type `test gagne`.
 
 <details>
-<summary>Map (spoilers)</summary>
+<summary>Map </summary>
 
 ```mermaid
 graph TD
