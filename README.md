@@ -81,6 +81,16 @@ Two choices worth a look:
 
 The full project report (in French) is in [`docs/report-fr.pdf`](docs/report-fr.pdf).
 
+## What I learned
+
+This project is how I came to understand several core parts of Java:
+
+- **`HashMap`**: each room stores its exits as direction → neighbouring room, so adding a new direction needs no new code. Items and locked doors are also looked up by name.
+- **`Stack`**: the rooms visited are stacked, which makes the `back` command simple.
+- **Inheritance and overriding**: `Beamer` extends `Item`, and `TransporterRoom` extends `Room` and overrides how its exits work.
+- **Splitting responsibilities**: the window, the game engine and the player are separate classes, each with its own job.
+- **Event-driven interfaces**: Swing buttons and the text field use an `ActionListener` to send commands to the engine.
+
 ## Author
 
 Thibault Lam-Detrait
