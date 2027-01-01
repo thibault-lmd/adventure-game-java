@@ -242,6 +242,7 @@ public class Player
         if ( vItem == null ) {
             return "You are not carrying '" + pItemName + "'!";
         }
+        this.aCurrentWeight -= vItem.getWeight();
         if ( vItem.getName().equals( "Cookie" ) ) {
             this.aMaxWeight *= 2;
             return "You ate the magic cookie! You can now carry " + this.aMaxWeight + "kg.";
@@ -250,7 +251,6 @@ public class Player
             this.equipOxygen();
             return "You equipped the oxygen bottle! You can now breathe freely.";
         }
-        this.aCurrentWeight -= vItem.getWeight();
         return "You ate " + vItem.getName();
     }
 
